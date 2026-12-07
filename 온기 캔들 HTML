@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>온기 캔들 | 수제 소이 향초</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 상단 -->
+  <header>
+    <h1>온기 캔들</h1>
+    <p>하루의 끝, 따뜻한 향으로 채우다</p>
+  </header>
+
+  <!-- 메뉴 -->
+  <nav>
+    <a href="#home">홈</a>
+    <a href="#scents">향 소개</a>
+    <a href="#products">제품</a>
+    <a href="#contact">문의</a>
+  </nav>
+
+  <div class="layout">
+
+    <!-- 본문 -->
+    <main>
+      <section id="home" class="hero">
+        <img src="images/hero.jpg" alt="온기 캔들 대표 상품">
+        <div class="hero-text">
+          <h2>소이 왁스로 만든 수제 향초</h2>
+          <p>콩에서 얻은 소이 왁스에 향을 담아 하나하나 손으로 부었습니다. 은은하게 오래 타고, 그을음이 적어 방 안이 한결 포근해집니다.</p>
+        </div>
+      </section>
+
+      <section id="scents">
+        <h2>향 소개</h2>
+        <p class="hint">향 이름을 눌러 보세요. 설명과 가격이 바뀝니다.</p>
+        <div class="scent-tabs">
+          <button class="scent-btn active" data-scent="lavender">라벤더</button>
+          <button class="scent-btn" data-scent="citrus">시트러스</button>
+          <button class="scent-btn" data-scent="woody">우디</button>
+        </div>
+
+        <div class="scent-detail">
+          <img id="detail-img" src="images/lavender.jpg" alt="라벤더 캔들">
+          <div class="detail-text">
+            <h3 id="detail-name">라벤더</h3>
+            <p id="detail-desc">잔잔한 보라빛 꽃향기. 하루를 마무리하며 긴장을 풀고 싶을 때 잘 어울립니다.</p>
+            <p class="price">단가 <strong id="detail-price">18,000원</strong></p>
+            <label for="qty">수량
+              <input type="number" id="qty" value="1" min="1">
+            </label>
+            <p class="total-line">총 가격 <strong id="total">18,000원</strong></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="products">
+        <h2>제품</h2>
+        <div class="products">
+          <article class="card" data-scent="lavender">
+            <img src="images/lavender.jpg" alt="라벤더 캔들">
+            <h3>라벤더</h3>
+            <p class="price">18,000원</p>
+          </article>
+          <article class="card" data-scent="citrus">
+            <img src="images/citrus.jpg" alt="시트러스 캔들">
+            <h3>시트러스</h3>
+            <p class="price">16,000원</p>
+          </article>
+          <article class="card" data-scent="woody">
+            <img src="images/woody.jpg" alt="우디 캔들">
+            <h3>우디</h3>
+            <p class="price">20,000원</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>문의</h2>
+        <p>주문과 선물 포장 문의는 아래로 연락해 주세요.</p>
+        <p>이메일: hello@ongi-candle.example &nbsp;|&nbsp; 전화: 010-0000-0000</p>
+      </section>
+    </main>
+
+    <!-- 사이드 -->
+    <aside>
+      <div class="side-box">
+        <h3>인기 상품</h3>
+        <ol>
+          <li>우디 캔들</li>
+          <li>라벤더 캔들</li>
+          <li>시트러스 캔들</li>
+        </ol>
+      </div>
+      <div class="side-box banner">
+        <h3>이벤트</h3>
+        <p>2개 이상 구매 시<br>선물 포장 무료</p>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- 하단 -->
+  <footer>
+    <p>온기 캔들 | 문의 hello@ongi-candle.example | 인스타그램 @ongi_candle</p>
+    <p>&copy; 2026 Ongi Candle. 웹코딩 기초 프로젝트 작품입니다.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
